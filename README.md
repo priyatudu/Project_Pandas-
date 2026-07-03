@@ -27,7 +27,4 @@ To clean raw crime data, perform exploratory data analysis, and generate meaning
 - Area-wise Crime Distribution
 - Exploratory Data Analysis (EDA)
 
-## Future Scope
 
-- Dashboard Creation using :contentReference[oaicite:0]{index=0}  
-- Predictive Crime Analysis using Machine Learning
